@@ -1,0 +1,6 @@
+{
+  "name": "MOMENT",
+  "description": "An editorial, offline-first Android photo and video gallery featuring curated timelines, smart albums, non-destructive photo editing, video playback, private PIN vault, and trash management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>MOMENT Gallery</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-high": "#ece7e5", "error": "#ba1a1a", "on-error-container": "#93000a", "secondary-fixed": "#ffdbcb", "tertiary-container": "#00a1ac", "tertiary-fixed-dim": "#5fd7e3", "on-surface-variant": "#55433b", "secondary-fixed-dim": "#ffb691", "tertiary-fixed": "#80f4ff", "on-secondary-fixed": "#341100", "surface-container-low": "#f7f3f0", "surface-dim": "#ded9d7", "on-secondary-container": "#783d1a", "surface-variant": "#e6e1df", "surface-container-lowest": "#ffffff", "surface-container": "#f2edeb", "on-primary": "#ffffff", "inverse-primary": "#ffb694", "secondary": "#8e4d2a", "error-container": "#ffdad6", "primary": "#994619", "on-surface": "#1c1b1a", "on-tertiary-fixed-variant": "#004f55", "primary-fixed-dim": "#ffb694", "surface-tint": "#994619", "inverse-surface": "#32302f", "outline": "#887269", "surface-container-highest": "#e6e1df", "on-secondary-fixed-variant": "#713714", "tertiary": "#006970", "on-tertiary-fixed": "#002022", "on-background": "#1c1b1a", "on-error": "#ffffff", "surface-bright": "#fdf8f6", "primary-fixed": "#ffdbcc", "on-tertiary": "#ffffff", "background": "#fdf8f6", "surface": "#fdf8f6", "on-primary-container": "#4d1b00", "secondary-container": "#feaa7f", "outline-variant": "#dbc1b6", "primary-container": "#d97746", "inverse-on-surface": "#f5f0ed", "on-tertiary-container": "#003034", "on-secondary": "#ffffff", "on-primary-fixed-variant": "#7a2f01", "on-primary-fixed": "#351000" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "1.75rem", "gutter": "1rem", "margin": "1.25rem", "space-2xs": "0.25rem", "margin-sm": "1rem", "space-lg": "1.25rem", "space-sm": "0.75rem", "space-md": "1rem", "gutter-sm": "0.5rem", "gutter-lg": "1.25rem", "margin-lg": "1.5rem", "space-xs": "0.5rem", "space-2xl": "2.5rem" }, fontFamily: { "display-lg-mobile": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"] }, fontSize: { "display-lg-mobile": ["30px", { lineHeight: "38px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-sm": ["14px", { lineHeight: "20px", letterSpacing: "0.005em", fontWeight: "400" }], "title-sm": ["16px", { lineHeight: "22px", letterSpacing: "-0.005em", fontWeight: "600" }], "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }], "title-md": ["18px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-md": ["15px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "caption": ["11px", { lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "500" }], "display-md": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "600" }], "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.025em", fontWeight: "700" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col relative"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] -ml-space-xs flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors active:scale-95" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><h1 class="font-title-md text-title-md text-on-surface tracking-tight text-center flex-1 px-space-xs truncate">Moment   Recently Deleted (Trash Management)</h1><div class="flex items-center gap-space-xs -mr-space-xs min-w-[44px] justify-end"><button class="min-h-[44px] px-space-md py-space-2xs rounded-full bg-primary-container text-on-primary font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all shadow-[0_2px_8px_rgba(217,119,70,0.25)] flex items-center justify-center" id="header-action-button" type="button">Action</button></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full text-on-surface select-none pb-32">
+<!-- Retention & Purge Configuration Bar -->
+<section class="px-margin pt-space-xs pb-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="inline-flex items-center justify-center w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">30-day local retention cycle</span>
+</div>
+<div class="flex items-center gap-space-2xs shrink-0">
+<button class="min-h-[32px] px-space-xs py-space-2xs rounded-full bg-surface-container hover:bg-surface-container-high transition-colors flex items-center gap-1.5 active:scale-95 text-on-surface" id="toggle-theme-mode" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">contrast</span>
+<span class="font-caption text-caption uppercase tracking-wider font-semibold">AMOLED Preview</span>
+</button>
+</div>
+</div>
+<!-- Telemetry Info Banner -->
+<div class="w-full p-space-md rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed/50 flex items-center justify-center text-primary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+            Items in Trash are purged after countdown expires. Stored offline on this device only <span class="font-label-sm text-label-sm text-on-surface-variant">(0 KB cloud sync)</span>.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-2xs">
+<button class="flex items-center gap-1.5 px-space-sm py-space-2xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm transition-all active:scale-95" id="dropdown-purge-btn" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">auto_delete</span>
+<span>Auto-purge: 30 days</span>
+<span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+<span class="font-caption text-caption text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-tertiary">lock</span>
+          Encrypted Vault
+        </span>
+</div>
+</div>
+</section>
+<!-- Quick Action Strip -->
+<section class="px-margin py-space-xs flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-sm text-title-sm text-on-surface">Oct 2024</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-surface-container text-on-surface-variant">9 items</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="font-label-md text-label-md text-primary font-medium hover:opacity-80 active:scale-95 transition-all" id="select-all-btn" type="button">
+        Deselect All
+      </button>
+<button class="flex items-center gap-1 font-label-md text-label-md text-error font-medium hover:opacity-80 active:scale-95 transition-all" id="open-empty-modal" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_sweep</span>
+<span>Empty</span>
+</button>
+</div>
+</section>
+<!-- 3-Column Visual Media Grid -->
+<section class="px-margin py-space-xs">
+<div class="grid grid-cols-3 gap-gutter-sm">
+<!-- Item 1 (Selected, Video with Big Sur placeholder) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img alt="Big Sur Sunset Coast" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrAhi_ntjnp2IH9XftaZPI46qYB-S_8w38cO9gVCAQDijcLGwH6PUi7Qs8e4X6QXGHS71FJSO4xqyrUQJlnt3qJCC_LD1T16LGNaWQWC1kPBot2cYHnz8mLgx5ShhNIdQwNaTGOMJWO7dqODtMoJOSw5eVPj8YuJJz1-ug3aMh7eNJnPUp35-pO_vUsC0E3Ktjk7zSHqwtoD8lpCUtJcrp820BNokn0AS9kbN0mWm9E"/>
+<!-- Top Overlay: Remaining Days Pill -->
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">14d</span>
+</div>
+<!-- Top Overlay: Selection Circle Checked -->
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<!-- Bottom Overlay: Duration & Date -->
+<div class="absolute bottom-1.5 left-1.5 right-1.5 flex items-center justify-between">
+<span class="px-1.5 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-caption text-caption flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">play_arrow</span>
+<span>1:15</span>
+</span>
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 18</span>
+</div>
+</div>
+<!-- Item 2 (Selected, Video with Kyoto Bamboo placeholder) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img alt="Kyoto Bamboo Forest stream" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDjQGEz4hWWiT6d_T_TNRc1WC7FDh8gnSY6mhdCZWT94bLa6whJyKucM5w1OlYzbGKONnpgvupDW4alGPzjF-CoVI9ZOjfnLnkHBEcSrRE3JB0SaT8p0S1ogYNks-6nonZix0eFb8HVz9BFsYuIVufQ4PdONk_xu6r7nJrLqm1FX-vSuV4HQ5uhEFZ6n47Ye0gRcPDqnuqiyq7NXpp_DHwN7empD39JXeRZMMmYDs0"/>
+<!-- Top Overlay: Urgent Expire Pill -->
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-error-container text-on-error-container shadow-sm">
+<span class="font-caption text-caption font-bold">1d left</span>
+</div>
+<!-- Top Overlay: Selection Circle Checked -->
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<!-- Bottom Overlay: Duration & Date -->
+<div class="absolute bottom-1.5 left-1.5 right-1.5 flex items-center justify-between">
+<span class="px-1.5 py-0.5 rounded-md bg-inverse-surface/80 text-inverse-on-surface font-caption text-caption flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">play_arrow</span>
+<span>0:42</span>
+</span>
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 02</span>
+</div>
+</div>
+<!-- Item 3 (Selected, Architectural Home) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Minimalist modern desert architectural pavilion with cantilevered warm cedar ceiling, rammed earth exterior walls, tranquil reflecting pond under golden sunset sky, pristine high-end architectural editorial photography, warm ochre and terracotta highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvpuV5sXCYmrb25hdf26W3osqkZr7HwlkEbd2ko8wRp9jFVXA2YPcPJl0q-RXMgaccjVHkkKphumUtaWo5wCYg50CxcdhG7kHwFMp5SKPHVQDhtVB1mTxX0vBcxk3fqzObZp1ray7Rc48Ql5GfkbskyRaSWxEocQt2TL4yEyhyroy9P0sPCEE7BFAnra6TQD1AkO-t3stbNyMrKpcFpffz6xZ00yHTtWdCkgMEew"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">3d</span>
+</div>
+<!-- Top Overlay: Selection Circle Checked -->
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-md" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 04</span>
+</div>
+</div>
+<!-- Item 4 (Unselected, Autumn Foliage Road) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Overhead drone perspective of serpentine mountain highway weaving through dense golden orange and crimson autumn maple forest, warm morning light, crisp misty shadows, ultra-rich organic textures, fine-art landscape photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWbkNCN-diaoHLjnPi5oJf_fSOHKQfjnoXgLG79lQT9IloXGrRwkDY7KTho0yFMYYJy1YQj8HurWLrhaOSPUeH60xhzg8SDu9aUMCNXOdk7PgCIsf1LMR7dRnQo8umqr-Z_0DYL_z5xALvgpXUsjicIYVIkG_LCoDpwv8mL_CsyxJBeX1P_AyXu9UsKlCX4I-Uz3kR-zQMh8p4-VkM_XyV1mrznRNQjcSSLJOuyg"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">28d</span>
+</div>
+<!-- Top Overlay: Unselected Circle -->
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/40 backdrop-blur-md flex items-center justify-center shadow-sm" type="button">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/60"></span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 29</span>
+</div>
+</div>
+<!-- Item 5 (Unselected, Ocean Sunset Waves) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Dramatic telephoto capture of golden hour ocean wave cresting with sea spray glistening against amber sunset sun, velvety deep oceanic blues and burning warm orange sky, fine art photographic print aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl4caFP0HSJ59Oivo97_RHhnHh377T4GVWhAbtCWRataAa0fGF-t5giSRFFYrutqccYJe537zyKZJVvvLfz7qBVFRwDHOpGkognyWShh1eF_OkCe_czI5olfwUw96dqd3-4JT8thQQsWSs77_1rFaQ6LPUd1cHfNHU47TP6cy_W3xpGR9VfCP2tcJmiQdDIrqW6BeUpfh0CPuguFl3eti5E0n-h1ZpPOt3n2m6GQ"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">22d</span>
+</div>
+<!-- Unselected Circle -->
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/40 backdrop-blur-md flex items-center justify-center shadow-sm" type="button">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/60"></span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 23</span>
+</div>
+</div>
+<!-- Item 6 (Unselected, Coffee Terrace Cafe) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Warm atmospheric close-up of artisan cappuccino on vintage rustic ceramic saucer sitting on marble cafe terrace table in European alleyway, soft dappled sunbeam, crisp editorial lifestyle framing, earthy terracotta undertones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtjW08mQEyHZEfEmL4-tV5Cugz0MzeQwgsTEyKJg_tm4gUoMJgEEdcCVya1Om1ImhYO6dzsasn_ah-dNtV2LWFz7RraiaWb15DSECKpnRITo68LA2m6z47DWC9Zv_BT3naWoPJ1-4VUl3dPJndXOGO4TV2b54yqkcNOKLrIYzVbEQyagZUag918PT0DBlpajQ4fcl9NMI3JbSSUo2ySIGFgl1qDqKdOC26TDo36g"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">19d</span>
+</div>
+<!-- Unselected Circle -->
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/40 backdrop-blur-md flex items-center justify-center shadow-sm" type="button">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/60"></span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 20</span>
+</div>
+</div>
+<!-- Item 7 (Unselected, Concrete Brutalist Geometry) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Architectural abstraction of sculpted concrete curved staircase bathed in directional warm afternoon raking light, clean sharp geometric shadows, modern museum interior, minimalist architectural composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUviLxV9KMtQuR1x4H0Z_2CYTrxCyv4rLSwxbLt9j1OBiOxJYYPSUiorPWtaSuHLRf1c2CJdZicDMV7-VgSDlPfG3RRXZwz_tgxQZrvyvafIFWC3UwrpggUUlxZjbrtXgzbKgc8YpLnBgOngW8cnavmvU-U_do2P2TGz1YKMzE0JI5U8LdEk-M0V8evcaOadUXrFv0oM6abBwHMQEKn_hIMf_mhHnbcolM83eTpA"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">11d</span>
+</div>
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/40 backdrop-blur-md flex items-center justify-center shadow-sm" type="button">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/60"></span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 12</span>
+</div>
+</div>
+<!-- Item 8 (Unselected, Nordic Pine Forest) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Dense emerald pine woodland with morning mist hovering above mossy forest floor, golden shafts of sunlight filtering through branches, tranquil natural landscape photography, cinematic atmospheric depth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV33gazXRH3ucIVIOtJeqXq6xiMjlxdMCit_wwgM-HW8vYdv-3ivEsvzVB9bZJWwfmkQFwHr4w_FsTnx4NQVIf7KC9k9mso6wnKBe1MgGduDOYa0U2O2y9pLEZwIwkc5SN3DAAfEwkADF7RH79opkDMPoFhV5_cz7ueaLvicigM51Ttdfe7meDA3NzcuecrcmOvftxVJKX7i_3oJ8t61jaIhs6DqQJVV0eorOxGA"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">7d</span>
+</div>
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/40 backdrop-blur-md flex items-center justify-center shadow-sm" type="button">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/60"></span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 08</span>
+</div>
+</div>
+<!-- Item 9 (Unselected, Ceramic Still Life) -->
+<div class="group relative aspect-[3/4] rounded-xl overflow-hidden shadow-sm bg-surface-container cursor-pointer select-none">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Still life composition of handmade terracotta vases and raw linen fabric resting on unpolished oak wood bench, warm studio light, earthy tactile textures, organic pottery craft photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4-ZT7VAQwZfQe4snVh9uEo4Mpq-MzkZ0YIppaNjZwsPwqxVy4kBICajIBHmaf3eS2RDJVwJcII39l26rZX9sljyAyOsr2zTKqxOjXob2QYuWSimwXr0iCyfWVHd8j8jq5Ml4wqnfmoPUzxQYR6XSHspzaA6sye1eBmaboRWjy9mRAwh7WdtQkgkRUGA8oCgSw_2JZivPXJokxitdIDgGmcEzxrYbzmUGjWTfwMQ"/>
+<div class="absolute top-1.5 left-1.5 flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="font-caption text-caption text-on-surface font-semibold">4d</span>
+</div>
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/40 backdrop-blur-md flex items-center justify-center shadow-sm" type="button">
+<span class="w-4 h-4 rounded-full bg-surface-container-lowest/60"></span>
+</button>
+<div class="absolute bottom-1.5 right-1.5">
+<span class="font-caption text-caption text-surface-container-lowest drop-shadow">Oct 05</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Storage Footprint Summary -->
+<section class="px-margin py-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-high/60 flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">hard_drive</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">Trash Storage Footprint</span>
+<span class="font-caption text-caption text-on-surface-variant">Recoverable local disk capacity</span>
+</div>
+</div>
+<span class="font-title-sm text-title-sm text-primary font-bold shrink-0">4.18 GB</span>
+</div>
+</section>
+<!-- Floating Selection Bottom Dock -->
+<aside class="fixed bottom-6 left-margin right-margin z-40 max-w-lg mx-auto">
+<div class="p-space-sm px-space-md rounded-full bg-surface-container-lowest/95 backdrop-blur-xl shadow-xl flex items-center justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate">3 items selected</span>
+<span class="font-caption text-caption text-on-surface-variant truncate">2.4 GB local space</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<!-- Restore Button -->
+<button class="min-h-[40px] px-space-md rounded-full bg-surface-container hover:bg-surface-container-high active:scale-95 transition-all flex items-center gap-1.5 text-primary" id="restore-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">restore</span>
+<span class="font-label-md text-label-md font-semibold">Restore (3)</span>
+</button>
+<!-- Delete Forever Button -->
+<button class="min-h-[40px] px-space-md rounded-full bg-error text-on-error hover:opacity-90 active:scale-95 transition-all shadow-[0_2px_8px_rgba(186,26,26,0.3)] flex items-center gap-1.5" id="dock-delete-forever-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_forever</span>
+<span class="font-label-md text-label-md font-semibold">Delete</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Interactive Confirmation Dialog / Bottom-sheet Backdrop Modal -->
+<div class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-space-sm bg-inverse-surface/60 backdrop-blur-sm transition-opacity duration-200 hidden" id="delete-confirmation-dialog">
+<div class="w-full max-w-sm rounded-2xl bg-surface-container-lowest shadow-2xl p-space-lg flex flex-col gap-space-md">
+<!-- Icon & Header -->
+<div class="flex flex-col items-center text-center gap-space-xs pt-space-2xs">
+<div class="w-14 h-14 rounded-full bg-error-container text-on-error-container flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-[28px]">delete_forever</span>
+</div>
+<h2 class="font-title-md text-title-md text-on-surface font-bold mt-space-2xs">Permanently Delete 3 Items?</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          These items will be permanently erased from your device storage immediately. This action is 100% permanent and cannot be undone (offline storage).
+        </p>
+</div>
+<!-- Quick Item Preview Strip -->
+<div class="p-space-xs rounded-xl bg-surface-container flex items-center justify-around gap-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">photo</span>
+<span class="font-label-sm text-label-sm text-on-surface">1 Photo</span>
+</div>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">videocam</span>
+<span class="font-label-sm text-label-sm text-on-surface">2 Videos</span>
+</div>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-error font-medium">2.4 GB</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<button class="w-full min-h-[46px] rounded-full bg-error text-on-error font-label-md text-label-md font-semibold hover:opacity-95 active:scale-98 transition-all shadow-[0_2px_10px_rgba(186,26,26,0.35)] flex items-center justify-center gap-2" id="confirm-permanent-delete-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_forever</span>
+<span>Permanently Delete</span>
+</button>
+<button class="w-full min-h-[44px] rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-medium hover:bg-surface-container-high active:scale-98 transition-all flex items-center justify-center" id="cancel-modal-btn" type="button">
+          Cancel
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification Pill for Restored / Purged Actions -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 px-space-md py-space-xs rounded-full bg-inverse-surface text-inverse-on-surface shadow-xl flex items-center gap-2 transition-all duration-300 opacity-0 pointer-events-none -translate-y-2" id="feedback-toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed" id="toast-icon">check_circle</span>
+<span class="font-label-md text-label-md" id="toast-message">3 items restored to camera roll</span>
+</div>
+</div>
+<script>
+  (function() {
+    // Client-side interactions & AMOLED preview toggle
+    const deleteBtn = document.getElementById('dock-delete-forever-btn');
+    const emptyBtn = document.getElementById('open-empty-modal');
+    const modal = document.getElementById('delete-confirmation-dialog');
+    const cancelModal = document.getElementById('cancel-modal-btn');
+    const confirmDelete = document.getElementById('confirm-permanent-delete-btn');
+    const restoreBtn = document.getElementById('restore-btn');
+    const themeToggleBtn = document.getElementById('toggle-theme-mode');
+    const toast = document.getElementById('feedback-toast');
+    const toastMsg = document.getElementById('toast-message');
+    const toastIcon = document.getElementById('toast-icon');
+
+    function showToast(message, icon) {
+      if (!toast) return;
+      toastMsg.textContent = message;
+      if (icon && toastIcon) toastIcon.textContent = icon;
+      toast.classList.remove('opacity-0', '-translate-y-2', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    if (deleteBtn && modal) {
+      deleteBtn.addEventListener('click', () => {
+        modal.classList.remove('hidden');
+      });
+    }
+
+    if (emptyBtn && modal) {
+      emptyBtn.addEventListener('click', () => {
+        modal.classList.remove('hidden');
+      });
+    }
+
+    if (cancelModal && modal) {
+      cancelModal.addEventListener('click', () => {
+        modal.classList.add('hidden');
+      });
+    }
+
+    if (confirmDelete && modal) {
+      confirmDelete.addEventListener('click', () => {
+        modal.classList.add('hidden');
+        showToast('3 items permanently deleted (2.4 GB freed)', 'delete_sweep');
+      });
+    }
+
+    if (restoreBtn) {
+      restoreBtn.addEventListener('click', () => {
+        showToast('3 items restored to Camera Roll', 'restore');
+      });
+    }
+
+    // Toggle simulated AMOLED Dark Mode container preview
+    let isAmoled = false;
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        isAmoled = !isAmoled;
+        const htmlElement = document.documentElement;
+        if (isAmoled) {
+          htmlElement.classList.add('dark');
+          themeToggleBtn.classList.add('bg-primary', 'text-on-primary');
+          themeToggleBtn.querySelector('span:last-child').textContent = 'Light Preview';
+          showToast('Switched to AMOLED #000000 Mode', 'dark_mode');
+        } else {
+          htmlElement.classList.remove('dark');
+          themeToggleBtn.classList.remove('bg-primary', 'text-on-primary');
+          themeToggleBtn.querySelector('span:last-child').textContent = 'AMOLED Preview';
+          showToast('Switched to Warm Light Mode', 'light_mode');
+        }
+      });
+    }
+  })();
+</script></main></body></html>

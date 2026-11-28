@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "background": "#fdf8f6", "on-background": "#1c1b1a", "on-tertiary-fixed": "#002022", "secondary-container": "#feaa7f", "on-tertiary": "#ffffff", "surface-container-high": "#ece7e5", "secondary": "#8e4d2a", "tertiary-fixed": "#80f4ff", "on-primary": "#ffffff", "outline": "#887269", "on-secondary-fixed": "#341100", "tertiary-fixed-dim": "#5fd7e3", "secondary-fixed-dim": "#ffb691", "tertiary-container": "#00a1ac", "on-secondary-container": "#783d1a", "surface-bright": "#fdf8f6", "surface-dim": "#ded9d7", "surface-container-highest": "#e6e1df", "on-secondary": "#ffffff", "error-container": "#ffdad6", "on-secondary-fixed-variant": "#713714", "on-primary-container": "#4d1b00", "surface-variant": "#e6e1df", "error": "#ba1a1a", "inverse-primary": "#ffb694", "on-tertiary-container": "#003034", "surface-container": "#f2edeb", "on-error": "#ffffff", "outline-variant": "#dbc1b6", "surface-container-low": "#f7f3f0", "primary-container": "#d97746", "inverse-surface": "#32302f", "primary-fixed": "#ffdbcc", "on-primary-fixed-variant": "#7a2f01", "primary-fixed-dim": "#ffb694", "surface-tint": "#994619", "on-primary-fixed": "#351000", "tertiary": "#006970", "on-surface": "#1c1b1a", "surface-container-lowest": "#ffffff", "surface": "#fdf8f6", "on-surface-variant": "#55433b", "on-tertiary-fixed-variant": "#004f55", "on-error-container": "#93000a", "secondary-fixed": "#ffdbcb", "primary": "#994619", "inverse-on-surface": "#f5f0ed" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "1.75rem", "margin-lg": "1.5rem", "space-xs": "0.5rem", "gutter-sm": "0.5rem", "space-2xs": "0.25rem", "space-md": "1rem", "gutter": "1rem", "space-2xl": "2.5rem", "margin-sm": "1rem", "space-sm": "0.75rem", "margin": "1.25rem", "gutter-lg": "1.25rem", "space-lg": "1.25rem" }, fontFamily: { "display-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "display-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "display-lg-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "title-sm": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.005em", "fontWeight": "400" }], "body-md": ["15px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script></head><body class="bg-black font-body-md text-body-md text-white antialiased pt-safe pb-safe flex flex-col min-h-screen"><main class="flex-1 flex flex-col relative w-full bg-black"><div class="flex flex-col w-full relative select-none overflow-hidden" id="player-container">
+<!-- Fullscreen Immersive Video Frame Layer -->
+<div class="relative w-full aspect-[9/16] max-h-[880px] bg-black overflow-hidden flex items-center justify-center">
+<!-- Video Still / Backdrop -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 scale-100" id="video-viewport" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASdIuwSfhbWmA-wD_o_h4O72E5q_cwYws4HmijxD3tp-oH9-p8UsBuX63qeWTBijrywCCfu5fE8YSYOvBt5WWITwDpjxNtYH7qbHrj85mqqVRJi0GVSXi7RpcyGUORy1QL1KK6Nva4-714u_wUXerdJy1nm0M1OS0EKOUqyKknfzgWOTHrziB3CvdROKXMvUaWAUDwB_kJBJlZUSp3Ba-Ie8dQkW4Gr07b3XNfbA');">
+</div>
+<!-- Cinematic Vignettes & Gradients for UI Tactility -->
+<div class="absolute inset-0 pointer-events-none bg-gradient-to-b from-black/85 via-transparent to-black/95"></div>
+<div class="absolute inset-0 pointer-events-none bg-radial-gradient from-transparent via-transparent to-black/40"></div>
+<!-- Double Tap Seek Ripple Indicators (Visual Delight) -->
+<div class="absolute left-6 top-1/2 -translate-y-1/2 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300 pointer-events-none" id="seek-left-indicator">
+<div class="w-16 h-16 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white text-title-md font-title-md shadow-2xl">
+<span class="material-symbols-outlined text-[32px]">replay_10</span>
+</div>
+<span class="font-label-sm text-label-sm text-white/90 mt-1.5 tracking-wider font-semibold">10s</span>
+</div>
+<div class="absolute right-6 top-1/2 -translate-y-1/2 flex flex-col items-center justify-center opacity-0 transition-opacity duration-300 pointer-events-none" id="seek-right-indicator">
+<div class="w-16 h-16 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white text-title-md font-title-md shadow-2xl">
+<span class="material-symbols-outlined text-[32px]">forward_10</span>
+</div>
+<span class="font-label-sm text-label-sm text-white/90 mt-1.5 tracking-wider font-semibold">10s</span>
+</div>
+<!-- HUD Gesture Sliders (Edge Indicators) -->
+<!-- Left: Brightness Level HUD -->
+<div class="absolute left-3 top-1/3 -translate-y-1/2 flex flex-col items-center gap-2 pointer-events-auto group">
+<div class="w-8 h-28 bg-black/50 backdrop-blur-md rounded-full p-1 flex flex-col items-center justify-end relative shadow-lg">
+<div class="w-full bg-primary-container rounded-full transition-all duration-150" style="height: 65%;"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-between py-2 pointer-events-none text-white/80">
+<span class="material-symbols-outlined text-[16px]">wb_sunny</span>
+<span class="font-caption text-caption text-white font-medium">65%</span>
+</div>
+</div>
+</div>
+<!-- Right: Volume Level HUD -->
+<div class="absolute right-3 top-1/3 -translate-y-1/2 flex flex-col items-center gap-2 pointer-events-auto group">
+<div class="w-8 h-28 bg-black/50 backdrop-blur-md rounded-full p-1 flex flex-col items-center justify-end relative shadow-lg">
+<div class="w-full bg-primary-container rounded-full transition-all duration-150" style="height: 80%;"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-between py-2 pointer-events-none text-white/80">
+<span class="material-symbols-outlined text-[16px]">volume_up</span>
+<span class="font-caption text-caption text-white font-medium">80%</span>
+</div>
+</div>
+</div>
+<!-- Floating Top Toolbar Pill -->
+<div class="absolute top-0 inset-x-0 z-30 px-3 pt-3">
+<div class="bg-black/55 backdrop-blur-md rounded-2xl px-3 py-2.5 flex items-center justify-between shadow-xl">
+<!-- Back Navigation Button -->
+<button aria-label="Back to Album" class="w-9 h-9 rounded-full bg-white/10 active:bg-white/25 flex items-center justify-center text-white transition-all transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<!-- Filename & High-End Tech Specs Badge Column -->
+<div class="flex flex-col items-center px-2 min-w-0 max-w-[210px] text-center">
+<div class="flex items-center gap-1.5 w-full justify-center">
+<span class="font-title-sm text-title-sm text-white font-semibold truncate tracking-tight">VID_20231114_0842.MOV</span>
+</div>
+<div class="flex items-center gap-1 mt-0.5 overflow-hidden">
+<span class="bg-white/15 px-1.5 py-0.5 rounded text-[10px] font-medium leading-none text-white/90">4K 60</span>
+<span class="text-[10px] font-normal text-white/60 leading-none">• 10-bit ProRes • 428 MB</span>
+</div>
+</div>
+<!-- Quick Video Actions -->
+<div class="flex items-center gap-1">
+<!-- Screen Lock -->
+<button aria-label="Lock screen controls" class="w-8 h-8 rounded-full bg-white/10 active:bg-white/20 flex items-center justify-center text-white/90 transition-transform active:scale-95" id="lock-btn" type="button">
+<span class="material-symbols-outlined text-[17px]" id="lock-icon">lock_open</span>
+</button>
+<!-- Info Details -->
+<button aria-label="Video Metadata" class="w-8 h-8 rounded-full bg-white/10 active:bg-white/20 flex items-center justify-center text-white/90 transition-transform active:scale-95" id="info-toggle-btn" type="button">
+<span class="material-symbols-outlined text-[17px]">info</span>
+</button>
+<!-- Overflow Options -->
+<button aria-label="More options" class="w-8 h-8 rounded-full bg-white/10 active:bg-white/20 flex items-center justify-center text-white/90 transition-transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[17px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Center Playback Cluster (Tactile Glass Spheres) -->
+<div class="absolute inset-0 flex items-center justify-center gap-6 z-20 pointer-events-none" id="center-controls">
+<!-- 10s Rewind -->
+<button aria-label="Rewind 10 seconds" class="pointer-events-auto w-12 h-12 rounded-full bg-black/45 backdrop-blur-md flex items-center justify-center text-white/90 hover:text-white active:scale-90 transition-all shadow-xl" id="rewind-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">replay_10</span>
+</button>
+<!-- Center Play/Pause Primary Action -->
+<button aria-label="Play or Pause" class="pointer-events-auto w-16 h-16 rounded-full bg-primary-container text-white flex items-center justify-center shadow-lg shadow-primary-container/40 active:scale-95 transition-all" id="play-pause-btn" type="button">
+<span class="material-symbols-outlined text-[32px]" id="play-pause-icon" style="font-variation-settings: 'FILL' 1;">pause</span>
+</button>
+<!-- 10s Forward -->
+<button aria-label="Fast forward 10 seconds" class="pointer-events-auto w-12 h-12 rounded-full bg-black/45 backdrop-blur-md flex items-center justify-center text-white/90 hover:text-white active:scale-90 transition-all shadow-xl" id="forward-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">forward_10</span>
+</button>
+</div>
+<!-- Bottom Controls Deck & Seeking Module -->
+<div class="absolute bottom-0 inset-x-0 z-30 px-3 pb-3 flex flex-col gap-2">
+<!-- Floating Seek Thumbnail Frame (Delight Feature) -->
+<div class="self-start ml-[32%] -mb-1 z-30 transition-transform duration-100 ease-out" id="seek-thumbnail-preview">
+<div class="bg-black/90 p-1 rounded-xl shadow-2xl flex flex-col items-center">
+<div class="w-20 h-12 rounded-lg overflow-hidden relative bg-neutral-900">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASdIuwSfhbWmA-wD_o_h4O72E5q_cwYws4HmijxD3tp-oH9-p8UsBuX63qeWTBijrywCCfu5fE8YSYOvBt5WWITwDpjxNtYH7qbHrj85mqqVRJi0GVSXi7RpcyGUORy1QL1KK6Nva4-714u_wUXerdJy1nm0M1OS0EKOUqyKknfzgWOTHrziB3CvdROKXMvUaWAUDwB_kJBJlZUSp3Ba-Ie8dQkW4Gr07b3XNfbA');"></div>
+<div class="absolute inset-0 bg-primary-container/10"></div>
+</div>
+<span class="font-caption text-caption text-white font-semibold mt-1 tracking-wider">01:24</span>
+</div>
+</div>
+<!-- Main Playback Dock -->
+<div class="bg-black/70 backdrop-blur-xl rounded-3xl p-3.5 shadow-2xl flex flex-col gap-2.5">
+<!-- Interactive Scrubber Bar -->
+<div class="w-full flex flex-col gap-1.5">
+<div class="relative w-full h-6 flex items-center cursor-pointer touch-none group" id="scrubber-container">
+<!-- Full Duration Rail -->
+<div class="w-full h-1 bg-white/20 rounded-full overflow-hidden relative">
+<!-- Buffer Bar -->
+<div class="absolute left-0 top-0 bottom-0 bg-white/35 rounded-full" style="width: 58%;"></div>
+<!-- Played Progress Fill -->
+<div class="absolute left-0 top-0 bottom-0 bg-primary-container rounded-full" id="progress-fill" style="width: 37%;"></div>
+</div>
+<!-- Luminous Glowing Thumb Knob -->
+<div class="absolute -translate-x-1/2 w-4 h-4 rounded-full bg-white shadow-md shadow-primary-container/80 flex items-center justify-center transition-transform group-hover:scale-125" id="progress-thumb" style="left: 37%;">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+</div>
+</div>
+<!-- Time Markers -->
+<div class="flex items-center justify-between px-0.5 -mt-1">
+<span class="font-label-sm text-label-sm text-white font-semibold tracking-wide" id="current-time">01:24</span>
+<span class="font-label-sm text-label-sm text-white/55 font-normal tracking-wide" id="total-duration">03:48</span>
+</div>
+</div>
+<!-- Secondary Tactile Controls Row -->
+<div class="flex items-center justify-between pt-1">
+<!-- Playback Speed Control -->
+<div class="relative">
+<button aria-label="Playback speed" class="h-7 px-2.5 rounded-full bg-white/10 active:bg-white/20 text-white font-label-sm text-label-sm font-semibold flex items-center gap-1 transition-colors" id="speed-btn" type="button">
+<span id="speed-label">1.0x</span>
+<span class="material-symbols-outlined text-[14px]">expand_more</span>
+</button>
+<!-- Speed Quick Select Modal (Floating popover) -->
+<div class="hidden absolute bottom-9 left-0 bg-black/90 backdrop-blur-lg rounded-2xl p-1.5 shadow-2xl flex flex-col gap-0.5 min-w-[70px] z-40" id="speed-menu">
+<button class="speed-option text-left px-2.5 py-1 rounded-xl text-white/70 hover:text-white font-caption text-caption" data-speed="0.5x" type="button">0.5x</button>
+<button class="speed-option text-left px-2.5 py-1 rounded-xl bg-primary-container text-white font-caption text-caption font-semibold" data-speed="1.0x" type="button">1.0x</button>
+<button class="speed-option text-left px-2.5 py-1 rounded-xl text-white/70 hover:text-white font-caption text-caption" data-speed="1.25x" type="button">1.25x</button>
+<button class="speed-option text-left px-2.5 py-1 rounded-xl text-white/70 hover:text-white font-caption text-caption" data-speed="1.5x" type="button">1.5x</button>
+<button class="speed-option text-left px-2.5 py-1 rounded-xl text-white/70 hover:text-white font-caption text-caption" data-speed="2.0x" type="button">2.0x</button>
+</div>
+</div>
+<!-- Video Specs Capsule -->
+<div class="bg-white/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-caption text-caption text-white font-semibold tracking-wider">HDR 10+</span>
+</div>
+<!-- Quick Audio / Display Actions -->
+<div class="flex items-center gap-1">
+<!-- Audio Mute / Unmute -->
+<button aria-label="Toggle mute" class="w-8 h-8 rounded-full bg-white/10 active:bg-white/20 flex items-center justify-center text-white/90 transition-transform active:scale-95" id="mute-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" id="volume-icon">volume_up</span>
+</button>
+<!-- Loop Toggle -->
+<button aria-label="Toggle repeat" class="w-8 h-8 rounded-full bg-white/10 active:bg-white/20 flex items-center justify-center text-primary-container transition-transform active:scale-95" id="loop-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">repeat_one</span>
+</button>
+<!-- Fullscreen Aspect Switcher -->
+<button aria-label="Adjust fit" class="w-8 h-8 rounded-full bg-white/10 active:bg-white/20 flex items-center justify-center text-white/90 transition-transform active:scale-95" id="fit-toggle-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">crop_free</span>
+</button>
+</div>
+</div>
+<!-- Collapsible Offline Metadata Pill -->
+<div class="pt-2 flex items-center justify-between text-white/60 font-caption text-caption" id="quick-meta-banner">
+<div class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[14px] text-white/40">smartphone</span>
+<span class="truncate">Pixel 8 Pro • 24mm ƒ/1.68 • ISO 80 • 1/120s</span>
+</div>
+<div class="flex items-center gap-1 text-white/40 flex-shrink-0">
+<span class="material-symbols-outlined text-[12px]">folder</span>
+<span class="text-[10px]">/DCIM/Camera</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Archival Metadata Modal Bottom Sheet (Offline Gallery Detail) -->
+<div class="hidden fixed inset-x-0 bottom-0 z-50 bg-neutral-950/95 backdrop-blur-2xl rounded-t-3xl p-5 shadow-2xl max-w-lg mx-auto transition-transform duration-300 transform translate-y-0" id="metadata-sheet">
+<div class="w-10 h-1 bg-white/20 rounded-full mx-auto mb-4"></div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">movie</span>
+<h3 class="font-title-sm text-title-sm text-white font-semibold">Archival Properties</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white/80" id="close-sheet-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Metadata Grid -->
+<div class="grid grid-cols-2 gap-2.5 text-left mb-3">
+<div class="bg-white/5 p-3 rounded-2xl">
+<span class="font-caption text-caption text-white/50 block">Resolution</span>
+<span class="font-title-sm text-title-sm text-white font-medium">3840 × 2160 (4K)</span>
+</div>
+<div class="bg-white/5 p-3 rounded-2xl">
+<span class="font-caption text-caption text-white/50 block">Frame Rate</span>
+<span class="font-title-sm text-title-sm text-white font-medium">59.94 fps</span>
+</div>
+<div class="bg-white/5 p-3 rounded-2xl">
+<span class="font-caption text-caption text-white/50 block">Codec &amp; Color</span>
+<span class="font-title-sm text-title-sm text-white font-medium">HEVC 10-bit HLG</span>
+</div>
+<div class="bg-white/5 p-3 rounded-2xl">
+<span class="font-caption text-caption text-white/50 block">Bitrate</span>
+<span class="font-title-sm text-title-sm text-white font-medium">112 Mbps</span>
+</div>
+</div>
+<div class="bg-white/5 p-3 rounded-2xl flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-white/60 text-[18px]">sd_card</span>
+<span class="font-caption text-caption text-white/70 truncate">Internal /DCIM/Camera/VID_20231114_0842.MOV</span>
+</div>
+<span class="font-caption text-caption text-primary-container font-semibold">Local</span>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // Interactive State Elements
+    const playPauseBtn = document.getElementById('play-pause-btn');
+    const playPauseIcon = document.getElementById('play-pause-icon');
+    const seekLeft = document.getElementById('seek-left-indicator');
+    const seekRight = document.getElementById('seek-right-indicator');
+    const rewindBtn = document.getElementById('rewind-btn');
+    const forwardBtn = document.getElementById('forward-btn');
+    const speedBtn = document.getElementById('speed-btn');
+    const speedMenu = document.getElementById('speed-menu');
+    const speedLabel = document.getElementById('speed-label');
+    const speedOptions = document.querySelectorAll('.speed-option');
+    const muteBtn = document.getElementById('mute-btn');
+    const volumeIcon = document.getElementById('volume-icon');
+    const lockBtn = document.getElementById('lock-btn');
+    const lockIcon = document.getElementById('lock-icon');
+    const infoToggleBtn = document.getElementById('info-toggle-btn');
+    const metaSheet = document.getElementById('metadata-sheet');
+    const closeSheetBtn = document.getElementById('close-sheet-btn');
+    const scrubberContainer = document.getElementById('scrubber-container');
+    const progressFill = document.getElementById('progress-fill');
+    const progressThumb = document.getElementById('progress-thumb');
+    const currentTimeText = document.getElementById('current-time');
+    const seekPreview = document.getElementById('seek-thumbnail-preview');
+
+    let isPlaying = true;
+    let isMuted = false;
+    let isLocked = false;
+    let currentSeconds = 84; // 01:24
+    const totalSeconds = 228; // 03:48
+
+    // Helper format function
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return (m < 10 ? '0' + m : m) + ':' + (s < 10 ? '0' + s : s);
+    }
+
+    // Play/Pause Toggle
+    playPauseBtn.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      playPauseIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+    });
+
+    // Rewind 10s with visual pulse
+    rewindBtn.addEventListener('click', () => {
+      currentSeconds = Math.max(0, currentSeconds - 10);
+      updateScrubberPosition();
+      showSeekIndicator(seekLeft);
+    });
+
+    // Forward 10s with visual pulse
+    forwardBtn.addEventListener('click', () => {
+      currentSeconds = Math.min(totalSeconds, currentSeconds + 10);
+      updateScrubberPosition();
+      showSeekIndicator(seekRight);
+    });
+
+    function showSeekIndicator(el) {
+      el.classList.remove('opacity-0');
+      el.classList.add('opacity-100');
+      setTimeout(() => {
+        el.classList.remove('opacity-100');
+        el.classList.add('opacity-0');
+      }, 500);
+    }
+
+    function updateScrubberPosition() {
+      const pct = (currentSeconds / totalSeconds) * 100;
+      progressFill.style.width = pct + '%';
+      progressThumb.style.left = pct + '%';
+      seekPreview.style.marginLeft = Math.max(5, Math.min(75, pct - 5)) + '%';
+      currentTimeText.textContent = formatTime(currentSeconds);
+    }
+
+    // Interactive Scrubber Drag/Click
+    scrubberContainer.addEventListener('click', (e) => {
+      const rect = scrubberContainer.getBoundingClientRect();
+      const pos = (e.clientX - rect.left) / rect.width;
+      const clamped = Math.max(0, Math.min(1, pos));
+      currentSeconds = Math.floor(clamped * totalSeconds);
+      updateScrubberPosition();
+    });
+
+    // Playback Speed dropdown toggle
+    speedBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      speedMenu.classList.toggle('hidden');
+    });
+
+    speedOptions.forEach(opt => {
+      opt.addEventListener('click', (e) => {
+        const val = opt.getAttribute('data-speed');
+        speedLabel.textContent = val;
+        speedOptions.forEach(o => {
+          o.classList.remove('bg-primary-container', 'text-white', 'font-semibold');
+          o.classList.add('text-white/70');
+        });
+        opt.classList.add('bg-primary-container', 'text-white', 'font-semibold');
+        opt.classList.remove('text-white/70');
+        speedMenu.classList.add('hidden');
+      });
+    });
+
+    // Close speed menu when clicking outside
+    document.addEventListener('click', () => {
+      if (!speedMenu.classList.contains('hidden')) {
+        speedMenu.classList.add('hidden');
+      }
+    });
+
+    // Mute/Volume Toggle
+    muteBtn.addEventListener('click', () => {
+      isMuted = !isMuted;
+      volumeIcon.textContent = isMuted ? 'volume_off' : 'volume_up';
+    });
+
+    // Touch Lock Toggle
+    lockBtn.addEventListener('click', () => {
+      isLocked = !isLocked;
+      lockIcon.textContent = isLocked ? 'lock' : 'lock_open';
+      const center = document.getElementById('center-controls');
+      center.style.opacity = isLocked ? '0.2' : '1';
+      center.style.pointerEvents = isLocked ? 'none' : 'auto';
+    });
+
+    // Metadata Modal Sheet Toggle
+    infoToggleBtn.addEventListener('click', () => {
+      metaSheet.classList.remove('hidden');
+    });
+
+    closeSheetBtn.addEventListener('click', () => {
+      metaSheet.classList.add('hidden');
+    });
+  })();
+</script></main>
+</body></html>

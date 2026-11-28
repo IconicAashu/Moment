@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "error-container": "#ffdad6", "secondary": "#8e4d2a", "surface-container-low": "#f7f3f0", "on-secondary-fixed-variant": "#713714", "on-background": "#1c1b1a", "on-surface": "#1c1b1a", "on-primary-fixed": "#351000", "surface-variant": "#e6e1df", "inverse-on-surface": "#f5f0ed", "on-tertiary-fixed": "#002022", "on-primary-fixed-variant": "#7a2f01", "surface-bright": "#fdf8f6", "secondary-fixed": "#ffdbcb", "primary-fixed-dim": "#ffb694", "surface-tint": "#994619", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#004f55", "on-secondary-fixed": "#341100", "on-tertiary": "#ffffff", "tertiary-fixed": "#80f4ff", "on-error-container": "#93000a", "on-error": "#ffffff", "outline-variant": "#dbc1b6", "on-primary-container": "#4d1b00", "on-tertiary-container": "#003034", "surface-container": "#f2edeb", "outline": "#887269", "tertiary-container": "#00a1ac", "on-primary": "#ffffff", "background": "#fdf8f6", "surface": "#fdf8f6", "inverse-primary": "#ffb694", "primary-container": "#d97746", "secondary-fixed-dim": "#ffb691", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#5fd7e3", "on-secondary-container": "#783d1a", "secondary-container": "#feaa7f", "surface-dim": "#ded9d7", "surface-container-high": "#ece7e5", "surface-container-highest": "#e6e1df", "on-surface-variant": "#55433b", "inverse-surface": "#32302f", "error": "#ba1a1a", "primary-fixed": "#ffdbcc", "primary": "#994619", "tertiary": "#006970" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-sm": "0.75rem", "margin": "1.25rem", "space-2xs": "0.25rem", "space-lg": "1.25rem", "space-xl": "1.75rem", "gutter": "1rem", "margin-sm": "1rem", "space-md": "1rem", "gutter-sm": "0.5rem", "space-2xl": "2.5rem", "gutter-lg": "1.25rem", "space-xs": "0.5rem", "margin-lg": "1.5rem" }, fontFamily: { "display-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-md": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "caption": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.025em", fontWeight: "700" }], "label-md": ["13px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "500" }], "display-md": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "600" }], "title-md": ["18px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.015em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "title-sm": ["16px", { lineHeight: "22px", letterSpacing: "-0.005em", fontWeight: "600" }], "display-lg-mobile": ["30px", { lineHeight: "38px", letterSpacing: "-0.02em", fontWeight: "700" }], "caption": ["11px", { lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "500" }], "body-sm": ["14px", { lineHeight: "20px", letterSpacing: "0.005em", fontWeight: "400" }], "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }], "body-md": ["15px", { lineHeight: "22px", letterSpacing: "0em", fontWeight: "400" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen antialiased"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button aria-label="Go Back" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><img alt="A refined minimalist monogram emblem for MOMENT gallery app featuring an aperture lens ring and an elegant geometric M lettermark, rendered in warm golden terracotta and deep charcoal.. Brand logo. - Primary color: #d97746
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDrwK2TBOWos4F48Ib8QPU6wcyct68NuVDcQCLmV0o5cu9e_I55NxwZBFxRDycLkGIE82KCKGt6WsgQ4k0U0A-4LxUTmBy6RbwSjhHaJ7G-UNV1KeL9pIOjRDvuEfkpJIDGhhXUsLTIsSuA1ZDwvvz2xbCLNCVYPtvaooeuByN-ThJiYkYoEq_40NCH86kbUavuEsBW4yaPo52MvJUYWOKvy6IHbGCcLPclMHVd0Ck"/><h1 class="font-title-md text-title-md text-on-surface ml-space-2xs">Search</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex flex-col relative w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full pb-safe">
+<!-- Search Header & Omnibar Container -->
+<section class="px-margin pt-space-xs pb-space-sm flex flex-col gap-space-sm">
+<!-- Omnibar Input Container -->
+<div class="relative w-full flex items-center bg-surface-container-low rounded-2xl shadow-sm px-space-md py-2.5 transition-all focus-within:shadow-md focus-within:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-outline text-[22px] shrink-0 mr-space-xs">search</span>
+<input class="w-full bg-transparent border-0 outline-none text-on-surface font-body-md text-body-md placeholder:text-outline/70 focus:ring-0" id="gallerySearchInput" placeholder="Search photos, albums, dates, filenames..." type="text" value="Kyoto Autumn"/>
+<div class="flex items-center gap-space-xs shrink-0 ml-space-xs">
+<button aria-label="Clear search input" class="w-7 h-7 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container-highest transition-colors active:scale-95" id="clearSearchBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+<button aria-label="Voice search dictation" class="w-8 h-8 rounded-full flex items-center justify-center text-primary hover:bg-primary-fixed/40 transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+</div>
+</div>
+<!-- Media Filter Chips Carousel -->
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5 -mx-margin px-margin">
+<button class="px-4 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm shrink-0 active:scale-95 transition-transform flex items-center gap-1">
+<span>All</span>
+<span class="text-[10px] opacity-80 font-mono">24</span>
+</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md shrink-0 active:scale-95 transition-colors">
+        Photos
+      </button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md shrink-0 active:scale-95 transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+<span>Videos</span>
+</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md shrink-0 active:scale-95 transition-colors">
+        RAW &amp; ProRES
+      </button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md shrink-0 active:scale-95 transition-colors">
+        Screenshots
+      </button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-md text-label-md shrink-0 active:scale-95 transition-colors">
+        Panoramas
+      </button>
+</div>
+</section>
+<!-- Recent Searches Drawer / Quick Tags -->
+<section class="px-margin pt-space-xs pb-space-md">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">history</span>
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Recent Searches</h2>
+</div>
+<button class="text-primary font-label-sm text-label-sm hover:underline active:opacity-75" type="button">
+        Clear All
+      </button>
+</div>
+<div class="flex flex-wrap gap-2 pt-1">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm rounded-full transition-colors group cursor-pointer">
+<span>Kyoto Nov 2023</span>
+<button aria-label="Remove search" class="text-outline hover:text-on-surface flex items-center" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm rounded-full transition-colors group cursor-pointer">
+<span class="text-secondary font-mono text-caption uppercase">RAW</span>
+<span>Arashiyama bamboo</span>
+<button aria-label="Remove search" class="text-outline hover:text-on-surface flex items-center" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm rounded-full transition-colors group cursor-pointer">
+<span>Portrait ƒ/1.8</span>
+<button aria-label="Remove search" class="text-outline hover:text-on-surface flex items-center" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-low hover:bg-surface-container text-on-surface font-body-sm text-body-sm rounded-full transition-colors group cursor-pointer">
+<span>Gion night rain</span>
+<button aria-label="Remove search" class="text-outline hover:text-on-surface flex items-center" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Local Taxonomy Exploration (Search By Category Bento) -->
+<section class="px-margin pb-space-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">
+        Indexed Catalogs
+      </h2>
+<span class="font-caption text-caption text-outline">Offline • Zero Cloud</span>
+</div>
+<!-- 2x2 Bento Category Cards -->
+<div class="grid grid-cols-2 gap-space-xs">
+<!-- Date Filter -->
+<div class="bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px] opacity-40 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all">chevron_right</span>
+</div>
+<div class="mt-3">
+<p class="font-title-sm text-title-sm text-on-surface">By Date</p>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">Autumn 2023 • 412 files</p>
+</div>
+</div>
+<!-- Media Format Filter -->
+<div class="bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-tertiary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px] opacity-40 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all">chevron_right</span>
+</div>
+<div class="mt-3">
+<p class="font-title-sm text-title-sm text-on-surface">Media Formats</p>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">CR3, DNG, ProRes 4K</p>
+</div>
+</div>
+<!-- Albums & Folders Filter -->
+<div class="bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-secondary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[18px]">photo_library</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px] opacity-40 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all">chevron_right</span>
+</div>
+<div class="mt-3">
+<p class="font-title-sm text-title-sm text-on-surface">Albums</p>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">Kyoto, Ceramics, Tea</p>
+</div>
+</div>
+<!-- File Size / Storage Filter -->
+<div class="bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm flex flex-col justify-between hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="flex items-center justify-between">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[18px]">hard_drive</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px] opacity-40 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all">chevron_right</span>
+</div>
+<div class="mt-3">
+<p class="font-title-sm text-title-sm text-on-surface">Storage &gt; 25MB</p>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">High-bitrate captures</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Query Results Header -->
+<section class="px-margin pt-space-xs pb-space-xs flex items-center justify-between border-t-0">
+<div class="flex items-baseline gap-2">
+<h3 class="font-title-md text-title-md text-on-surface">Matching Results</h3>
+<span class="font-caption text-caption text-primary font-semibold px-2 py-0.5 bg-primary-fixed/50 rounded-full">24 files found</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-low rounded-xl p-1">
+<button aria-label="Grid layout" class="w-7 h-7 rounded-lg bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</button>
+<button aria-label="Detailed list layout" class="w-7 h-7 rounded-lg text-outline hover:text-on-surface flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">view_agenda</span>
+</button>
+</div>
+</section>
+<!-- Date Group 1: Arashiyama -->
+<section class="px-margin mb-space-lg">
+<div class="flex items-center gap-2 py-2">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+<h4 class="font-title-sm text-title-sm text-on-surface">November 14, 2023</h4>
+<span class="text-outline">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Arashiyama, Kyoto</span>
+</div>
+<!-- 3-Column Photography Grid -->
+<div class="grid grid-cols-3 gap-gutter-sm">
+<!-- Item 1: RAW Maple Leaf -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Intense vivid scarlet and ochre Japanese autumn maple leaves bathed in soft morning sunlight along a tranquil stone moss walkway in Kyoto, fine art photography, warm amber tones, 50mm shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwCQ88ebaHYrB8CMk8ndr9jk4vwe62PLiNrqWGoJWU0xEFdPaKrkwVlhlYLFdLOgHuD27Uc9kxP9of2UQBADL65E7_53ePO1P8OyksEaKgMGT5MPndzz5rdWK_FAnmxueZW9N4j-UqVcv01_v8vNwhPDnRlpd8TD6CYpHoc4tBeRMmNkOJhixPexkgsVWPkTMNhEij0ac3OB1N3LPRimjCJUA2zZG4PB7cEua4EQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-1.5 left-1.5 bg-on-background/70 backdrop-blur-md px-1.5 py-0.5 rounded text-[9px] font-mono text-white tracking-widest uppercase">
+          RAW
+        </div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          CR3_8492.CR3
+        </p>
+</div>
+<!-- Item 2: Video Bamboo Path -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Towering green bamboo groves of Arashiyama Kyoto with golden sunbeams filtering down onto an empty wooden pathway, soft ethereal mist, warm golden hour palette, tranquil zen aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI43Pq8_v07sZ8as_r1oeRO8aoE8-uP-tgOJUg7zyfXKAXR2sARrMNQfvp985NM-MKHhZB0eJnjyfHctmkqqLdBG5X6y2B69X0pTiWPlAPhRQmDaAHuJ0xUm3xV3-ObWZQyYBLmyOdLzJirsydK6Xrugk1KSk6KopeMme2H-9HpgSk3sJs0i2Q8Ulkc-Rsi9gCwocRM9-Vey4ZfruKM1LtdPxNKJ4n9mQ7OaIw6A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-1.5 right-1.5 bg-on-background/70 backdrop-blur-md px-1.5 py-0.5 rounded-full flex items-center gap-0.5 text-[9px] font-medium text-white">
+<span class="material-symbols-outlined text-[10px]">play_arrow</span>
+<span>0:24</span>
+</div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          MOV_0911.MP4
+        </p>
+</div>
+<!-- Item 3: Tenryu-ji Temple Garden -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Reflections of fiery red autumnal maples and pine trees in a glass-like koi pond at Tenryu-ji temple garden in Kyoto, traditional rock formations, high definition architectural photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5xWf0xS8gV5aoUMV-wK-04ky8HjAHonrpxokplmaGWf7KrHkAUoHJKWaVquiQIY2HnoSjpXiVsvCTQsED7CqMBQBQzZqUfZyvRiufBdW8UP2mYUtNRm93ajvrAX0zbCbzxJ2qL6biwKEO9190UOM-ClK3RowdPE04DkC5Bai5fTMMwA_TxH6wYy9KuzrJBcR2W7w4lzg6uGBfpD8pf2lYCBNI8g7v5-m6dhpRIA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          MOMENT_1042.JPG
+        </p>
+</div>
+<!-- Item 4: Katsura River Wooden Boat -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Traditional Japanese wooden riverboat drifting along the Katsura River framed by vibrant multi-colored autumn forested hillsides, warm atmospheric morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv5jeBvJhKn5wlfSuM9wstrs5c6SBg7iR_hiY9W2yIt8pRr3lR-O0l4-WlwrBkFYmD7_yWboAmU96LdKY8K3F2MFhsq6jAq3P1wUuNgYxynmhJP6pFSB8DchCrbdIlQHhcOCriC5EQBE-m7PwYzOjinz0FTeMic9Fm5sszidPNhyVFYrq6pN5rKK0DrWnMkqnpefeS-yYecNwAtQ8FPGU-JN7MfrERMGP_JtBZfQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          IMG_8501.JPG
+        </p>
+</div>
+<!-- Item 5: Ceramic Teacup with Matcha -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Artisanal terracotta and textured stoneware ceramic bowl containing vibrant green frothy matcha tea placed on a rustic dark timber table with fallen golden leaves, warm atmospheric interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKMLaA2oC17RplS-onYO5JTXGikvrTlOHmn8bVXLOAqKeDXU64ZBwOQcYOmYKKI_QJgcK7uPRuilompKyFJ1F5FlBwDn3Lez0UnV2wLDx5i9orV8H6CUz_l4hGqobo_XiTj0UWAWHwu9lcB2jkr_3fp5WdY-OAvZ8-uooW4mklhGAbn_3MUP_KP4THgdpLxy6DiZ-mnWMvZ60FjValRjMaNmeirn0g9JKO0HNzXA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-1.5 left-1.5 bg-on-background/70 backdrop-blur-md px-1.5 py-0.5 rounded text-[9px] font-mono text-white tracking-widest uppercase">
+          RAW
+        </div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          CR3_8518.CR3
+        </p>
+</div>
+<!-- Item 6: Autumn Torii Gate Angle -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Vermilion red wooden Torii gate glowing against a canopy of golden ginkgo and fiery maple foliage in historic Kyoto, low-angle dramatic framing, crisp detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp1z9svcsLf_iRSyW2_3Cg1gI6UgL29idSOkL0QOG1CmIXBtJq7LDHaO34qraq0vT20wR6e2qsa3okNpFQx4XeZx4cmLh6QwiCyD_uyrX7Lrdz-J8DchpopSUveGeJqzNBeFJjVDLpmsj4WxuTBwOqAaKLb1a5ao83E2GM66Ou3bpaYfF2ajwouAhmy4eyNWR8z2ioLAZuXk41YJkcYnZOdvIcAAc9izIFSnK0Vw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          IMG_8530.JPG
+        </p>
+</div>
+</div>
+</section>
+<!-- Date Group 2: Fushimi Inari -->
+<section class="px-margin pb-24">
+<div class="flex items-center gap-2 py-2">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+<h4 class="font-title-sm text-title-sm text-on-surface">November 12, 2023</h4>
+<span class="text-outline">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Fushimi Inari Shrine</span>
+</div>
+<!-- 3-Column Photography Grid -->
+<div class="grid grid-cols-3 gap-gutter-sm">
+<!-- Item 7: Torii Tunnel Corridor -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Endless perspective corridor of bright vermilion Torii gates with natural sunlight creating rhythmic geometric shadows on the stone floor, Kyoto Fushimi Inari Taisha, high contrast architectural capture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQMlgjuni8jBNrulHo2tNsRLL5RMzS31jUFWcPKLleMvEapPd1RUleM_s0fhxh8uduRU_AxJB1ew1GIQx2sAuFBuPJw1nWVkdRq9oD1eErfR2TBOn8nPLETh5N2iNv1ALandmhNnVRXMyRWF8ah-UYduHFNd1uKagj_ty9N1zLGWdHWIG_JXF819tdidX_ApEaVjKmhRtuGF0BZSPo1KZsSCio19n60vh2ur8JOQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          MOMENT_0974.JPG
+        </p>
+</div>
+<!-- Item 8: Video Fox Shrine Stone Lantern -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Weathered granite Kitsune stone fox statue holding a jeweled scroll with moss clinging to the carved stone base in autumn woods, warm diffuse evening ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQGrccPH2XioPxbt_MvkS93t9tzgUyglcx0Bp4Y_gG-nd-X8kszjidMxQcfIobINj247QiT3se89exS_biyy9lR6XIA34JbFPqPwVqBQNDOm7nztzrQdAPI1FkIVLh634le0fnRl2unOgJEOHatQ79OsCKZkWfLFt8Wq_8gtstaQSbHtOTTQfvjhTVlhex-kGDUl47aXcXDbOk0-CilOR4-H8ZccuaS6taqgv_Rw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-1.5 right-1.5 bg-on-background/70 backdrop-blur-md px-1.5 py-0.5 rounded-full flex items-center gap-0.5 text-[9px] font-medium text-white">
+<span class="material-symbols-outlined text-[10px]">play_arrow</span>
+<span>1:08</span>
+</div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          VID_4K_032.MOV
+        </p>
+</div>
+<!-- Item 9: Gion Lanterns Dusk -->
+<div class="group relative aspect-square rounded-xl overflow-hidden bg-surface-container-high shadow-sm cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Narrow historic cobblestone alleyway in Gion Kyoto at twilight with warm glowing paper lanterns illuminating wooden machiya lattice facades and wet reflective paving stones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfYM7mA3pJM6Rl8jfEIHTL0MypDia3l5Wsb_SbfAHPnLohdvUb4fISoydh1b36N8_6JSbCOOD7pxoFTvbIjMAqigU91k5xXjEisCxH7xBpQiOUAOIOyFG__CbHEW4hw7DujXQckKnGA01CWS5S8ChZYkfRXS79o2IORMTO1KEVPB1iyyTVlfGdx7iJFMTNGitKL0i-L0xoNpAEfHQ42dH3vLp-hbohks3IElQaJw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent opacity-90"></div>
+<div class="absolute top-1.5 left-1.5 bg-on-background/70 backdrop-blur-md px-1.5 py-0.5 rounded text-[9px] font-mono text-white tracking-widest uppercase">
+          RAW
+        </div>
+<p class="absolute bottom-1.5 left-1.5 right-1.5 text-[10px] font-mono text-white truncate drop-shadow-sm">
+          CR3_8340.CR3
+        </p>
+</div>
+</div>
+</section>
+<!-- Editorial Floating Navigation Bar (Photos, Albums, Explore / Search Active) -->
+<div class="fixed bottom-4 left-0 right-0 z-40 flex justify-center pointer-events-none px-4">
+<nav class="pointer-events-auto flex items-center gap-6 px-7 py-3 bg-surface-container-lowest/95 backdrop-blur-md rounded-full shadow-lg border border-outline-variant/30">
+<!-- Photos Tab -->
+<button class="flex flex-col items-center gap-0.5 text-outline hover:text-on-surface transition-colors active:scale-90" type="button">
+<span class="material-symbols-outlined text-[22px]">photo_library</span>
+<span class="text-[10px] font-medium">Photos</span>
+</button>
+<!-- Albums Tab -->
+<button class="flex flex-col items-center gap-0.5 text-outline hover:text-on-surface transition-colors active:scale-90" type="button">
+<span class="material-symbols-outlined text-[22px]">folder_copy</span>
+<span class="text-[10px] font-medium">Albums</span>
+</button>
+<!-- Search / Explore Tab (Active) -->
+<button class="flex flex-col items-center gap-0.5 text-primary active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">manage_search</span>
+<span class="text-[10px] font-semibold text-primary">Search</span>
+<div class="w-1 h-1 rounded-full bg-primary mt-0.5"></div>
+</button>
+<!-- Settings / Archive Tab -->
+<button class="flex flex-col items-center gap-0.5 text-outline hover:text-on-surface transition-colors active:scale-90" type="button">
+<span class="material-symbols-outlined text-[22px]">tune</span>
+<span class="text-[10px] font-medium">Tools</span>
+</button>
+</nav>
+</div>
+</div>
+<script>
+  (function () {
+    const input = document.getElementById('gallerySearchInput');
+    const clearBtn = document.getElementById('clearSearchBtn');
+
+    if (input && clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        input.focus();
+      });
+    }
+  })();
+</script></main></body></html>

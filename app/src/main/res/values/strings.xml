@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MOMENT</string>
+    <string name="nav_photos">Photos</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_search">Search</string>
+    <string name="cd_search">Search moments</string>
+    <string name="cd_settings">Profile and settings</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share media</string>
+    <string name="cd_delete">Move to trash</string>
+    <string name="cd_edit">Edit photo</string>
+    <string name="cd_info">Media details</string>
+</resources>

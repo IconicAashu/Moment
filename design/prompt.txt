@@ -1,0 +1,136 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. MOMENT Gallery - Home (Light Mode) — Initial Screen
+2. MOMENT Gallery - Home (Dark Mode)
+3. MOMENT Gallery - Albums (Light Mode)
+4. MOMENT Gallery - Albums (Dark Mode)
+5. MOMENT Photo Viewer (Light Mode)
+6. MOMENT Photo Viewer (Dark Mode)
+7. MOMENT Photo Editor (Dark Mode)
+8. MOMENT Photo Editor (Light Mode)
+9. MOMENT Gallery - Explore (Light Mode)
+10. MOMENT Gallery - Explore (Dark Mode)
+11. MOMENT Gallery - Search (Dark Mode)
+12. MOMENT Gallery - Search (Light Mode)
+13. MOMENT Gallery - Settings (Light Mode)
+14. MOMENT Gallery - Settings (Dark Mode)
+15. MOMENT - Private Vault Lock (Dark Mode)
+16. MOMENT - Private Vault Lock (Light Mode)
+17. MOMENT - Create Vault PIN (Light Mode)
+18. MOMENT Video Player (Dark Mode)
+19. MOMENT Video Player (Light Mode)
+20. MOMENT Gallery - Create Album (Light Mode)
+21. MOMENT Gallery - Create Album (Dark Mode)
+22. MOMENT - Recently Deleted (Trash Management)
+23. MOMENT - First-Launch Onboarding & Media Permission
+24. MOMENT - Empty States Showcase
+
+### Navigation Flow
+- MOMENT - Private Vault Lock (Dark Mode):
+  - Element (xpath: `//button[@aria-label='Return to Gallery']`) → MOMENT Gallery - Explore (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@id='btn-unlock']`) → MOMENT - Empty States Showcase (push transition)
+  - Element (xpath: `//button[contains(text(), 'Forgot PIN?')]`) → MOMENT - Create Vault PIN (Light Mode) (push transition)
+- MOMENT Gallery - Albums (Dark Mode):
+  - Element (xpath: `//a[@data-path='photos-timeline']`) → MOMENT Gallery - Home (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='explore-memories']`) → MOMENT Gallery - Explore (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='search-moments']`) → MOMENT Gallery - Search (Dark Mode) (push transition)
+  - Element (xpath: `//button[@id='btn-new-album']`) → MOMENT Gallery - Create Album (Light Mode) (slide_up transition)
+  - Element (xpath: `//span[text()='Kyoto Autumn']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT Photo Viewer (Light Mode) (push transition)
+- MOMENT Gallery - Settings (Dark Mode):
+  - Element (xpath: `//button[@aria-label='Go Back']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+  - Element (xpath: `//span[text()='Private Folder']/ancestor::button`) → MOMENT - Private Vault Lock (Dark Mode) (push transition)
+  - Element (xpath: `//span[text()='PIN Protection']/ancestor::button`) → MOMENT - Create Vault PIN (Light Mode) (push transition)
+  - Element (xpath: `//span[text()='Recently Deleted Management']/ancestor::button`) → MOMENT - Recently Deleted (Trash Management) (push transition)
+- MOMENT - Empty States Showcase:
+  - Element (xpath: `//button[@aria-label='Go back']`) → MOMENT Gallery - Explore (Light Mode) (push_back transition)
+  - Element (xpath: `//button[contains(., 'Browse Camera Roll')]`) → MOMENT Gallery - Home (Light Mode) (push transition)
+  - Element (xpath: `//button[contains(., 'Create Album')]`) → MOMENT Gallery - Create Album (Light Mode) (slide_up transition)
+- MOMENT - First-Launch Onboarding & Media Permission:
+  - Element (xpath: `//button[contains(., 'Continue to Gallery')]`) → MOMENT Gallery - Home (Light Mode) (push transition)
+- MOMENT Gallery - Create Album (Light Mode):
+  - Element (xpath: `//button[@aria-label='Go back']`) → MOMENT Gallery - Albums (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@id='confirm-create-album-btn']`) → MOMENT Gallery - Albums (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@id='action-create-album']`) → MOMENT Gallery - Albums (Light Mode) (push_back transition)
+- MOMENT Gallery - Albums (Light Mode):
+  - Element (xpath: `//a[@data-path='photos-timeline']`) → MOMENT Gallery - Home (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='explore-memories']`) → MOMENT Gallery - Explore (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='search-moments']`) → MOMENT Gallery - Search (Dark Mode) (push transition)
+  - Element (xpath: `//button[contains(@aria-label, 'Create new album')]`) → MOMENT Gallery - Create Album (Light Mode) (slide_up transition)
+  - Element (xpath: `//span[text()='Kyoto Autumn']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT Photo Viewer (Light Mode) (push transition)
+  - Element (xpath: `//header//div[contains(@class, 'rounded-full') and contains(@class, 'bg-primary')]`) → MOMENT Gallery - Settings (Light Mode) (push transition)
+- MOMENT Gallery - Explore (Light Mode):
+  - Element (xpath: `//a[@data-path='photos-timeline']`) → MOMENT Gallery - Home (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='albums-collection']`) → MOMENT Gallery - Albums (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='search-moments']`) → MOMENT Gallery - Search (Dark Mode) (push transition)
+  - Element (xpath: `//h4[text()='Recently Deleted']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT - Recently Deleted (Trash Management) (push transition)
+  - Element (xpath: `//h4[text()='Hidden Vault']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT - Private Vault Lock (Dark Mode) (push transition)
+  - Element (xpath: `//h2[text()='Favorites']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT Gallery - Explore (Dark Mode) (push transition)
+  - Element (xpath: `//h4[text()='Videos']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT Video Player (Dark Mode) (push transition)
+  - Element (xpath: `//header//div[contains(@class, 'rounded-full') and contains(@class, 'bg-primary')]`) → MOMENT Gallery - Settings (Light Mode) (push transition)
+- MOMENT Gallery - Settings (Light Mode):
+  - Element (xpath: `//button[@aria-label='Go Back']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+  - Element (xpath: `//span[text()='Private Folder']/ancestor::button`) → MOMENT - Private Vault Lock (Dark Mode) (push transition)
+  - Element (xpath: `//span[text()='PIN Protection']/ancestor::button`) → MOMENT - Create Vault PIN (Light Mode) (push transition)
+  - Element (xpath: `//span[text()='Recently Deleted Management']/ancestor::button`) → MOMENT - Recently Deleted (Trash Management) (push transition)
+- MOMENT - Recently Deleted (Trash Management):
+  - Element (xpath: `//button[@aria-label='Go back']`) → MOMENT Gallery - Explore (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@id='restore-btn']`) → MOMENT Gallery - Home (Light Mode) (push transition)
+- MOMENT Gallery - Home (Light Mode):
+  - Element (xpath: `//a[@data-path='albums-collection']`) → MOMENT Gallery - Albums (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='explore-memories']`) → MOMENT Gallery - Explore (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='search-moments']`) → MOMENT Gallery - Search (Dark Mode) (push transition)
+  - Element (xpath: `//header//div[contains(@class, 'rounded-full') and contains(@class, 'bg-primary')]`) → MOMENT Gallery - Settings (Light Mode) (push transition)
+  - Element (xpath: `//div[@id='group-today']//div[contains(@class, 'aspect-[4/3]')]`) → MOMENT Photo Viewer (Light Mode) (push transition)
+  - Element (xpath: `//div[@id='group-today']//span[text()='0:24']/ancestor::div[contains(@class, 'aspect-square')]`) → MOMENT Video Player (Dark Mode) (push transition)
+- MOMENT Video Player (Dark Mode):
+  - Element (xpath: `//button[@aria-label='Back to Album']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+- MOMENT Photo Viewer (Dark Mode):
+  - Element (xpath: `//button[@id='btn-back']`) → MOMENT Photo Viewer (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@id='btn-edit']`) → MOMENT Photo Editor (Dark Mode) (push transition)
+- MOMENT Gallery - Create Album (Dark Mode):
+  - Element (xpath: `//button[@aria-label='Go back']`) → MOMENT Gallery - Albums (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@id='btn-create-album-main']`) → MOMENT Gallery - Albums (Light Mode) (push_back transition)
+- MOMENT Photo Editor (Dark Mode):
+  - Element (xpath: `//button[@aria-label='Discard changes and exit']`) → MOMENT Photo Viewer (Light Mode) (push_back transition)
+  - Element (xpath: `//button[contains(text(), 'Save')]`) → MOMENT Photo Viewer (Light Mode) (push_back transition)
+- MOMENT Gallery - Explore (Dark Mode):
+  - Element (xpath: `//a[@data-path='photos-timeline']`) → MOMENT Gallery - Home (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='albums-collection']`) → MOMENT Gallery - Albums (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='search-moments']`) → MOMENT Gallery - Search (Dark Mode) (push transition)
+  - Element (xpath: `//span[text()='Recently Deleted']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT - Recently Deleted (Trash Management) (push transition)
+  - Element (xpath: `//span[text()='Hidden Albums']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT - Private Vault Lock (Dark Mode) (push transition)
+- MOMENT - Private Vault Lock (Light Mode):
+  - Element (xpath: `//button[@aria-label='Return to Gallery']`) → MOMENT Gallery - Explore (Light Mode) (push_back transition)
+  - Element (xpath: `//button[contains(., 'Unlock Vault')]`) → MOMENT - Empty States Showcase (push transition)
+  - Element (xpath: `//button[contains(text(), 'Forgot PIN?')]`) → MOMENT - Create Vault PIN (Light Mode) (push transition)
+- MOMENT Video Player (Light Mode):
+  - Element (xpath: `//button[@aria-label='Back to Album']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+- MOMENT Photo Editor (Light Mode):
+  - Element (xpath: `//button[@aria-label='Discard and back']`) → MOMENT Photo Viewer (Light Mode) (push_back transition)
+  - Element (xpath: `//button[contains(text(), 'Save')]`) → MOMENT Photo Viewer (Light Mode) (push_back transition)
+- MOMENT Gallery - Search (Light Mode):
+  - Element (xpath: `//button[@aria-label='Go Back']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+  - Element (xpath: `//nav//button[span[text()='Photos']]`) → MOMENT Gallery - Home (Light Mode) (none transition)
+  - Element (xpath: `//nav//button[span[text()='Albums']]`) → MOMENT Gallery - Albums (Light Mode) (none transition)
+- MOMENT - Create Vault PIN (Light Mode):
+  - Element (xpath: `//button[@aria-label='Go Back']`) → MOMENT - Private Vault Lock (Dark Mode) (push_back transition)
+  - Element (xpath: `//button[contains(., 'Continue to Confirm')]`) → MOMENT - Private Vault Lock (Dark Mode) (push transition)
+- MOMENT Photo Viewer (Light Mode):
+  - Element (xpath: `//button[@aria-label='Back to Album']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+  - Element (xpath: `//button[@aria-label='Edit adjustments']`) → MOMENT Photo Editor (Dark Mode) (push transition)
+  - Element (xpath: `//div[@id='photo-frame']`) → MOMENT Photo Viewer (Dark Mode) (push transition)
+- MOMENT Gallery - Search (Dark Mode):
+  - Element (xpath: `//button[@aria-label='Go Back']`) → MOMENT Gallery - Home (Light Mode) (push_back transition)
+  - Element (xpath: `//div[contains(@class, 'grid')]//div[contains(@class, 'cursor-pointer')][1]`) → MOMENT Photo Viewer (Light Mode) (push transition)
+  - Element (xpath: `//span[text()='0:24']/ancestor::div[contains(@class, 'cursor-pointer')]`) → MOMENT Video Player (Dark Mode) (push transition)
+- MOMENT Gallery - Home (Dark Mode):
+  - Element (xpath: `//a[@data-path='albums-collection']`) → MOMENT Gallery - Albums (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='explore-memories']`) → MOMENT Gallery - Explore (Light Mode) (none transition)
+  - Element (xpath: `//a[@data-path='search-moments']`) → MOMENT Gallery - Search (Dark Mode) (push transition)
+  - Element (xpath: `//header//div[contains(@class, 'rounded-full') and contains(@class, 'bg-primary')]`) → MOMENT Gallery - Settings (Light Mode) (push transition)
+  - Element (xpath: `//div[contains(@onclick, 'Torii Path at Sunset')]`) → MOMENT Photo Viewer (Dark Mode) (push transition)
+
+Make sure the screen are connected as defined in the navigation flow.
