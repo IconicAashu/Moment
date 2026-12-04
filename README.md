@@ -19,10 +19,10 @@ MOMENT is an offline-first, privacy-focused Android Gallery application built wi
 ---
 
 ## Screenshots
+<img width="1080" height="2301" alt="Screenshot_20261204_130600" src="https://github.com/user-attachments/assets/6288820f-ee0b-4fe1-a272-1d348d541000" />
+<img width="1080" height="2301" alt="Screenshot_20261204_130548" src="https://github.com/user-attachments/assets/e050623c-4786-4070-91e3-f8f3e841435a" />
+<img width="1080" height="2301" alt="Screenshot_20261204_130536" src="https://github.com/user-attachments/assets/126c2073-87e5-4046-9754-30b3b2634388" />
 
-| Photos | Explore | Settings |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/photos.jpg" alt="MOMENT Photos" width="240" /> | <img src="docs/screenshots/explore.jpg" alt="MOMENT Explore" width="240" /> | <img src="docs/screenshots/settings.jpg" alt="MOMENT Settings" width="240" /> |
 
 ---
 
